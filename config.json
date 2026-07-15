@@ -1,0 +1,5 @@
+{
+  "api_url": "https://pcard-api.example.com",
+  "version_check_endpoint": "/mobile/v1/agent/check-update",
+  "status": "active"
+}
