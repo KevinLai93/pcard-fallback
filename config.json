@@ -1,5 +1,5 @@
 {
-  "api_url": "https://pcard-api.example.com",
+  "api_url": "https://popkard-api.kwstool.com",
   "version_check_endpoint": "/mobile/v1/agent/check-update",
   "status": "active"
 }
